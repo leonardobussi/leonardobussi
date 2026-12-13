@@ -3,7 +3,7 @@
 
 ##### Good fleece here
 
-⚓️ 27 years old <br>
+⚓️ 28 years old <br>
 🎓 Graduated in Big Data in Agribusiness at Fatec Shunji Nishimura. [gitlab](https://gitlab.com/bdag/) <br>
 💻 Mid-level developer at [DPOnet](https://www.dponet.com.br/) <br>
 🇧🇷 Born in São Paulo, Brazil <br>
@@ -25,7 +25,7 @@
 
 📸 [Instagram](https://instagram.com/bussi_leo) <br>
 💼 [LinkedIn](https://www.linkedin.com/in/leonardobbussi/) <br>
-🎮 [Steam](https://steamcommunity.com/id/leonardobussi) <br>
+🎮 [Steam](https://steamcommunity.com/id/buss1) <br>
 
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=leonardobussi.leonardobussi)
